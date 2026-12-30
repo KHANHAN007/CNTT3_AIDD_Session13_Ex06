@@ -1,0 +1,8 @@
+npm test (evidence/before-test.txt)
+node scripts/capture-responses.js before.txt
+Recorded 15 responses to before.txt
+npm test (evidence/after-test.txt)
+node scripts/capture-responses.js after.txt
+Recorded 15 responses to after.txt
+git diff --no-index before.txt after.txt
+exit code 0
